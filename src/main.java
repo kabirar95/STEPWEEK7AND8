@@ -18,7 +18,7 @@ public class main {
         return 5000 / perimeter; // 5 km = 5000 meters
     }
 
-    public static void main(String[] args) {
+    public static main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
         // Q1
